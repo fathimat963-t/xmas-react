@@ -1,0 +1,15 @@
+.christmas-girl {
+  animation: slideFromRight 1.5s ease-out forwards;
+}
+
+@keyframes slideFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(200px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

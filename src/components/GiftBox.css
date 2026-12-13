@@ -1,0 +1,106 @@
+
+.gift-container {
+  position: relative;
+  width: 250px;
+  height: 220px;
+  margin: auto;
+}
+
+.gift-box {
+  position: absolute;
+  width: 200px;
+  height: 140px;
+  background: #c62828;
+  bottom: 0;
+  left: 25px;
+  border: 4px solid #f5c542;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.gift-ribbon-vertical {
+  position: absolute;
+  width: 35px;
+  height: 100%;
+  background: #f5c542;
+  left: 78px;
+}
+
+.gift-ribbon-horizontal {
+  position: absolute;
+  width: 100%;
+  height: 15px;
+  background: #f5c542;
+  top: 60px;
+}
+
+.gift-lid {
+  position: absolute;
+  width: 220px;
+  height: 40px;
+  background: #e53935;
+  border: 4px solid #f5c542;
+  border-radius: 8px;
+  left: 15px;
+  bottom: 135px;
+  z-index: 3;
+  transition: transform 0.8s ease;
+}
+
+.lid-open {
+  transform: translateY(-100px) rotate(-20deg);
+}
+
+.gift-ribbon {
+  width: 35px;
+  height: 100%;
+  background: #f5c542;
+  margin: auto;
+}
+
+.gift-bow {
+  position: absolute;
+  top: -40px;
+  left: 75px;
+  font-size: 40px;
+}
+
+/* Full Screen Balloons */
+
+.balloon-screen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.balloon {
+  position: absolute;
+  bottom: -100px;
+  font-size: 55px;
+  animation: balloonFloat 7s linear infinite;
+}
+
+@keyframes balloonFloat {
+  0% {
+    transform: translateY(0) rotate(-10deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(-60vh) rotate(15deg);
+  }
+
+  100% {
+    transform: translateY(-120vh) rotate(-15deg);
+    opacity: 0;
+  }
+}

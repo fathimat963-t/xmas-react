@@ -1,0 +1,215 @@
+.hero-section {
+  position: relative;
+  min-height: 650px;
+  overflow: hidden;
+  background: linear-gradient(
+    to bottom,
+    #031f16,
+    #073b29,
+    #0b4934
+  );
+  display: flex;
+  align-items: center;
+}
+
+/* Overlay */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle,
+    transparent,
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+/* Snow */
+
+.snow {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  color: white;
+  font-size: 25px;
+  letter-spacing: 70px;
+  opacity: 0.7;
+  animation: snow 5s linear infinite;
+}
+
+@keyframes snow {
+  0% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(600px);
+  }
+}
+
+/* Main Container */
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Left Tree */
+
+.hero-tree {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-tree img {
+  width: 100%;
+  max-width: 280px;
+  height: 420px;
+  object-fit: contain;
+}
+
+/* Center Content */
+
+.hero-content {
+  text-align: center;
+  color: white;
+}
+
+.season-text {
+  color: #facc15;
+  font-size: 15px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 75px;
+  font-family: cursive;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 80px;
+  font-family: cursive;
+  font-weight: bold;
+  margin: 0;
+  color: #facc15;
+}
+
+.welcome-text {
+  font-size: 19px;
+  margin-top: 25px;
+  color: white;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-top: 15px;
+  color: #dddddd;
+}
+
+/* Explore Button */
+
+.explore-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 35px;
+  background: #b91c1c;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 17px;
+  border: 2px solid #facc15;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+/* Right Santa */
+
+.hero-santa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-santa img {
+  width: 100%;
+  max-width: 350px;
+  height: 480px;
+  object-fit: contain;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+  .hero-container {
+    grid-template-columns: 1fr 1fr;
+    padding: 30px 15px;
+  }
+
+  .hero-tree {
+    display: none;
+  }
+
+  .hero-content h1 {
+    font-size: 55px;
+  }
+
+  .hero-content h2 {
+    font-size: 55px;
+  }
+
+  .hero-santa img {
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hero-section {
+    min-height: auto;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    padding: 60px 15px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content h2 {
+    font-size: 50px;
+  }
+
+  .welcome-text {
+    font-size: 16px;
+  }
+
+  .hero-santa img {
+    height: 300px;
+    max-width: 250px;
+  }
+
+  .season-text {
+    font-size: 12px;
+  }
+}
